@@ -1,0 +1,71 @@
+<p>
+  قاعات ومختبرات للدراسة أو إقامة فعالية — مع مراجعة الطلبات ومنع تعارض الحجوزات لنفس القاعة والفترة الزمنية.
+</p>
+
+<section>
+  <h2>ساعات العمل</h2>
+  <p>يوميًا من الساعة 08:00 صباحًا حتى 04:00 مساءً.</p>
+</section>
+
+<section>
+  <h2>تقديم طلب حجز</h2>
+  <div id="alertBox" class="alert"></div>
+
+  <form id="bookingForm">
+    <div class="form-grid">
+      <div>
+        <label for="userName">الاسم الكامل</label>
+        <input id="userName" type="text" placeholder="أدخل اسمك" required>
+      </div>
+
+      <div>
+        <label for="userEmail">البريد الإلكتروني</label>
+        <input id="userEmail" type="email" placeholder="name@example.com" required>
+      </div>
+
+      <div>
+        <label for="room">القاعة / المختبر</label>
+        <select id="room" required>
+          <option value="">-- اختر القاعة أو المختبر --</option>
+          <option value="مختبر الحاسوب 1">مختبر الحاسوب 1</option>
+          <option value="مختبر الشبكات">مختبر الشبكات</option>
+          <option value="قاعة المحاضرات A">قاعة المحاضرات A</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="date">تاريخ الحجز</label>
+        <input id="date" type="date" required>
+      </div>
+
+      <div>
+        <label for="startTime">وقت البداية</label>
+        <input id="startTime" type="time" min="08:00" max="15:30" required>
+      </div>
+
+      <div>
+        <label for="endTime">وقت النهاية</label>
+        <input id="endTime" type="time" min="08:30" max="16:00" required>
+      </div>
+    </div>
+
+    <button type="submit" class="btn-primary">إرسال طلب الحجز</button>
+  </form>
+</section>
+
+<section>
+  <h2>مراجعة طلبات الحجز وإدارة التعارضات</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>المستخدم</th>
+        <th>القاعة</th>
+        <th>التاريخ</th>
+        <th>الفترة</th>
+        <th>الحالة النهائية</th>
+        <th>إجراء المسؤول</th>
+      </tr>
+    </thead>
+    <tbody id="bookingsBody"></tbody>
+  </table>
+</section>
